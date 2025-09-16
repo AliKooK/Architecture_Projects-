@@ -1,0 +1,67 @@
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Component/ALU.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Component/Comparator.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Component/Extender.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Component/RigesterFile .v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Component/Splitter.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/ControlUnits/ControlUnit.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/ControlUnits/PcControlUnit.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Hazard & Forwording/killUnit.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Buffers/MEM_WB.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Buffers/EX_MEM.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Buffers/ID_EX.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Buffers/IF_ID.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Hazard & Forwording/Stall_Unit.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Hazard & Forwording/Hazard_ControlUnit.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Memory/DataMemory.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Memory/InstructionsMemory.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Hazard & Forwording/ForwardingUnit.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Stages/Execution.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Stages/Fetch.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Stages/Memory.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Stages/Decode.v|]
+TemplateId=2
+tab=lu
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\PiplinedProcessor\src/Main_Piplined_Unit.v|]
+TemplateId=2
+ActiveDocument=1
+tab=lu
